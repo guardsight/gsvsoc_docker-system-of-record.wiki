@@ -1,6 +1,3 @@
-Welcome to the gsvsoc_docker-system-of-record wiki!
-Below is a Roadmap of the Plan
-
 <h1>R1 - needs</h1>
 <ol>
 	<li> Basic Visualizations / Dashboards  exported in a format that can be imported to Kibana at docker creation. May include such things as daily reports of failed logins, new users, or account lockouts </li>
