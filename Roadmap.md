@@ -1,18 +1,15 @@
 <h1>R1 - needs</h1>
 <ol>
-	<li> Basic Visualizations / Dashboards  exported in a format that can be imported to Kibana at docker creation. May include such things as daily reports of failed logins, new users, or account lockouts</li>
-	<li> Scalable hardware requirements </li>
-        <li> Add Customization Script </li>
 	<li> Peer review grammatical and semantic errors </li>
+	<li> Record introduction video</li>
+	<li> Make repository easy to read and aesthetically pleasing </li>
 	<li> How-to install tutorials </li>
-	<li> Mass testing </li>
-	<li> Make repo easy to read and aesthetically pleasing </li>
-	<li> Record video / Hold live webcast </li>
 </ol>
 
 
 <h1>R2 - needs</h1>
 <ol>
+        <li> Add Windows / Centos Instructions </li> 
 	<li> Implement Elastalert </li>
 	<li> Implement Wiki </li>
         <li> Implement Fleet Manager </li>
